@@ -4,7 +4,7 @@
         "model": "Hume",
         "name": "Hume v1.1.0(latest)",
         "filepath": "https://raw.githubusercontent.com/UmbrellaCompanyTech/firmware/refs/heads/main/bin/hume_v1.1.0.bin",
-        "description": "-Added a setting to enable/disable trail bypass.\n-mono/stereo, morph speed, and trail settings can now be changed via CC.\n-Reduced noise when switching to bypass.\n-Reduced noise when changing volume via MIDI.\nCorrection of relative phase.\n\n-トレイルバイパスの有効/無効の設定が可能に\n-mono/stereo、morph speed、trailの設定をCCで変更可能に\n-bypass時のノイズを軽減\n-MIDIでvolumeを変化させたときのノイズを軽減\n相対位相の修正",
+        "description": "-Added a setting to enable/disable trail bypass.\n-mono/stereo, morph speed, and trail settings can now be changed via CC.\n-Reduced noise when switching to bypass.\n-Reduced noise when changing volume via MIDI.\n-Correction of relative phase.\n\n-トレイルバイパスの有効/無効の設定が可能に\n-mono/stereo、morph speed、trailの設定をCCで変更可能に\n-bypass時のノイズを軽減\n-MIDIでvolumeを変化させたときのノイズを軽減\n-相対位相の修正",
         "bgColor": "#fffaf0",
         "active": true
     },
