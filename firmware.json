@@ -4,7 +4,7 @@
         "model": "Hume",
         "name": "Hume v1.1.1(latest)",
         "filepath": "https://raw.githubusercontent.com/UmbrellaCompanyTech/firmware/refs/heads/main/bin/hume_v1.1.1.bin",
-        "description": "-Bug Fix the gain would drop when the mono input setting.\nmono input設定時のゲインが落ちてしまうバグを修正",
+        "description": "-Bug Fix the gain would drop when the mono input setting.\n-mono input設定時のゲインが落ちてしまうバグを修正",
         "bgColor": "#fffaf0",
         "active": true
     },
