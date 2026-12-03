@@ -1,8 +1,16 @@
-[
+[        {
+        "id": 4,
+        "model": "Hume",
+        "name": "Hume v1.1.2(latest)",
+        "filepath": "https://raw.githubusercontent.com/UmbrellaCompanyTech/firmware/refs/heads/main/bin/hume_v1.1.2.bin",
+        "description": "-Bug Fix where the device would fail to boot if the power was toggled during a QSPI write operation.\nQSPI書き込み時に電源のオンオフを行うと起動しなくなるバグの修正",
+        "bgColor": "#fffaf0",
+        "active": true
+    },
         {
         "id": 3,
         "model": "Hume",
-        "name": "Hume v1.1.1(latest)",
+        "name": "Hume v1.1.1",
         "filepath": "https://raw.githubusercontent.com/UmbrellaCompanyTech/firmware/refs/heads/main/bin/hume_v1.1.1.bin",
         "description": "-Bug Fix the gain would drop when the mono input setting.\n-mono input設定時のゲインが落ちてしまうバグを修正",
         "bgColor": "#fffaf0",
